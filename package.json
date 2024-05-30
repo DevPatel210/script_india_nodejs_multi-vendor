@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "NODE_ENV=production node index.js",
+    "start": "node init && NODE_ENV=production node index.js",
     "prod": "NODE_ENV=production nodemon index.js",
-    "dev": "nodemon index.js",
+    "dev": "node init && nodemon index.js",
     "demo": "node index.js"
   },
   "keywords": [],
